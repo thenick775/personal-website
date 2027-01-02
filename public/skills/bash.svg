@@ -1,5 +1,6 @@
 <svg class="bash-logo" width="70" height="70" version="1.1" id="Layer_1"
-	xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 512 512" xml:space="preserve">
+	xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	viewBox="0 0 512 512" xml:space="preserve">
 <style>
 	.bash-logo .st0 { fill: none; }
 	.bash-logo .st1 { fill: #ffffff; }
@@ -12,7 +13,7 @@
 	.bash-logo .stop-5 { stop-color: #a9a7a8; }
 	.bash-logo .stop-6 { stop-color: #878484; }
 	.bash-logo .stop-7 { stop-color: #6d6968; }
-</style>
+	</style>
 	<g>
 		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0.7071" y2="0.7071">
 			<stop class="stop-1" offset="0" />
